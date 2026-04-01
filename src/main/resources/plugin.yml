@@ -1,0 +1,21 @@
+name: MCAlerts
+main: com.frqme.mCAlerts.MCAlerts
+version: 1.2.0
+api-version: '1.21'
+description: Real-time Pikud HaOref alerts for Minecraft players by city.
+author: frqme
+depend: [PlaceholderAPI]
+commands:
+  mcalerts:
+    description: Main command for MCAlerts.
+    usage: /mcalerts [history|test|testapi|confirm|clearhistory|hologram]
+permissions:
+  mcalerts.test:
+    description: Allows use of test commands.
+    default: op
+  mcalerts.confirm:
+    description: Allows confirmation of test commands.
+    default: op
+  mcalerts.clear:
+    description: Allows clearing the alert history.
+    default: op
