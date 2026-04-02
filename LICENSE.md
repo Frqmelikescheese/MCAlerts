@@ -42,5 +42,6 @@ guaranteed. In no event shall the authors or copyright holders be liable
 for any claim, damages, or other liability, whether in an action of
 contract, tort, or otherwise, arising from, out of, or in connection with
 the Software or the use or other dealings in the Software.
-
+### 6. Revocation and Removal
+The license granted to you for the Software is revocable at the sole discretion of the original owner (Frqme). If Frqme requests that you stop using the Software, you must promptly cease all use of the Software and delete all copies of it in your possession or under your control, including from any servers on which it is installed.
 By using, modifying, or distributing the Software, you agree to these terms.
