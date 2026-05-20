@@ -218,7 +218,7 @@ Use this command to diagnose connectivity. It will tell you exactly whether your
 
 ## 📜 License
 
-Released under the **MIT License**. Use it, fork it, self-host it, do whatever you want — just don't sell it as your own.
+Released under a custom license in the liscence tab
 
 ---
 
